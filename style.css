@@ -1,0 +1,245 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+/* BODY */
+
+body{
+
+background: #f4f8ff;
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+/* CONTAINER */
+
+.container-inicio{
+
+background:white;
+
+width:420px;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+text-align:center;
+
+}
+
+/* LOGO */
+
+.container-inicio h1{
+
+color:#2563eb;
+
+font-size:38px;
+
+margin-bottom:10px;
+
+}
+
+/* TEXTO */
+
+.container-inicio p{
+
+color:#64748b;
+
+margin-bottom:30px;
+
+font-size:15px;
+
+}
+
+/* OPÇÕES */
+
+.opcoes{
+
+display:flex;
+
+gap:20px;
+
+justify-content:center;
+
+}
+
+/* CARDS */
+
+.card-opcao{
+
+flex:1;
+
+background:#f8fbff;
+
+border:2px solid #dbeafe;
+
+border-radius:18px;
+
+padding:30px 20px;
+
+cursor:pointer;
+
+transition:0.25s;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+
+}
+
+/* HOVER */
+
+.card-opcao:hover{
+
+transform:translateY(-5px);
+
+background:#dbeafe;
+
+border-color:#2563eb;
+
+}
+
+/* ÍCONE */
+
+.card-opcao h2{
+
+font-size:42px;
+
+margin-bottom:15px;
+
+}
+
+/* TEXTO CARD */
+
+.card-opcao p{
+
+margin:0;
+
+font-size:18px;
+
+font-weight:bold;
+
+color:#1e293b;
+
+}
+
+/* INPUTS */
+
+.container-inicio input,
+.container-inicio select{
+
+width:100%;
+
+padding:14px;
+
+margin-top:12px;
+
+border:1px solid #cbd5e1;
+
+border-radius:12px;
+
+outline:none;
+
+font-size:14px;
+
+transition:0.2s;
+
+}
+
+/* FOCUS */
+
+.container-inicio input:focus,
+.container-inicio select:focus{
+
+border-color:#2563eb;
+
+box-shadow:0 0 0 3px rgba(37,99,235,0.15);
+
+}
+
+/* BOTÃO */
+
+.container-inicio button{
+
+width:100%;
+
+padding:14px;
+
+margin-top:20px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:12px;
+
+font-size:15px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.2s;
+
+}
+
+/* HOVER BOTÃO */
+
+.container-inicio button:hover{
+
+background:#1d4ed8;
+
+}
+
+/* LINKS */
+
+.container-inicio a{
+
+color:#2563eb;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+.container-inicio a:hover{
+
+text-decoration:underline;
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:500px){
+
+.container-inicio{
+
+width:90%;
+
+padding:30px 20px;
+
+}
+
+.opcoes{
+
+flex-direction:column;
+
+}
+
+}

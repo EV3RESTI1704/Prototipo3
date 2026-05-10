@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Sistema do Aluno</title>
+
+<link rel="stylesheet" href="aluno.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- MENU -->
+
+<div class="barra">
+
+<div class="logo">
+📚 Classconect
+</div>
+
+<div class="menu-item" onclick="abrirSalas()">
+<span>📚</span>
+<span>Salas</span>
+</div>
+
+<div class="menu-item" onclick="abrirAtividades()">
+<span>📝</span>
+<span>Atividades</span>
+</div>
+
+<div class="menu-item" onclick="abrirAvisos()">
+<span>📢</span>
+<span>Avisos</span>
+</div>
+
+<div class="menu-item" onclick="abrirCalendario()">
+<span>📅</span>
+<span>Calendário</span>
+</div>
+
+<div class="menu-item" onclick="abrirChat()">
+<span>🤖</span>
+<span>Chat AI</span>
+</div>
+
+<div class="menu-item sair" onclick="voltarInicio()">
+<span>⬅️</span>
+<span>Voltar</span>
+</div>
+
+
+</div>
+
+
+<!-- PRINCIPAL -->
+
+<div class="principal">
+
+<!-- TOPO -->
+
+<div class="topbar">
+
+<h3>Área do Aluno</h3>
+
+<input
+type="text"
+placeholder="🔎 Buscar conteúdo..."
+>
+
+</div>
+
+
+<!-- CONTEÚDO -->
+
+<div class="conteudo">
+
+<h2 id="titulo">
+Salas
+</h2>
+
+<div id="conteudo"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="aluno.js"></script>
+
+</body>
+
+</html>

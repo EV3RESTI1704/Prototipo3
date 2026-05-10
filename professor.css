@@ -1,0 +1,224 @@
+body {
+
+margin: 0;
+font-family: Arial;
+background: #f4f8ff;
+
+}
+
+/* LAYOUT */
+
+.container {
+
+display: flex;
+height: 100vh;
+
+}
+
+
+/* MENU */
+
+.barra {
+
+width: 220px;
+background: #2563eb;
+
+display: flex;
+flex-direction: column;
+
+padding-top: 20px;
+
+color: white;
+
+}
+
+/* LOGO */
+
+.logo {
+
+font-size: 24px;
+font-weight: bold;
+
+padding: 20px;
+
+text-align: center;
+
+border-bottom: 1px solid rgba(255,255,255,0.2);
+
+margin-bottom: 20px;
+
+}
+
+/* MENU ITEM */
+
+.menu-item {
+
+display: flex;
+align-items: center;
+
+gap: 12px;
+
+padding: 15px 20px;
+
+cursor: pointer;
+
+transition: 0.2s;
+
+font-size: 16px;
+
+}
+
+.menu-item:hover {
+
+background: #1d4ed8;
+
+}
+
+
+/* PRINCIPAL */
+
+.principal {
+
+flex: 1;
+
+display: flex;
+flex-direction: column;
+
+}
+
+/* TOPO */
+
+.topbar {
+
+background: white;
+
+padding: 15px 20px;
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+box-shadow: 0 1px 5px rgba(0,0,0,0.08);
+
+}
+
+/* BUSCA */
+
+.topbar input {
+
+width: 300px;
+
+padding: 10px;
+
+border-radius: 8px;
+
+border: 1px solid #ccc;
+
+}
+
+/* CONTEÚDO */
+
+.conteudo {
+
+padding: 20px;
+
+overflow-y: auto;
+
+}
+
+/* TÍTULO */
+
+h2 {
+
+color: #2563eb;
+margin-top: 0;
+
+}
+
+/* CARDS */
+
+.card {
+
+background: white;
+
+padding: 20px;
+
+border-radius: 12px;
+
+margin-bottom: 15px;
+
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+}
+
+/* INPUTS */
+
+input,
+textarea {
+
+width: 100%;
+
+padding: 10px;
+
+margin-top: 10px;
+
+border-radius: 8px;
+
+border: 1px solid #ccc;
+
+}
+
+/* BOTÃO */
+
+button {
+
+padding: 10px 15px;
+
+background: #2563eb;
+
+color: white;
+
+border: none;
+
+border-radius: 8px;
+
+cursor: pointer;
+
+margin-top: 10px;
+
+}
+
+button:hover {
+
+background: #1d4ed8;
+
+}
+
+/* IA */
+
+.ia-box {
+
+background: white;
+
+padding: 20px;
+
+border-radius: 12px;
+
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+}
+/* BOTÃO VOLTAR */
+
+.sair {
+
+margin-top: auto;
+
+background: rgba(255,255,255,0.1);
+
+}
+
+.sair:hover {
+
+background: #dc2626;
+
+}
